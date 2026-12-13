@@ -12,7 +12,7 @@ int partition(vector<int>& arr,int st,int end){
         }
     }
     idx++;
-    swap(arr[end],arr[idx]);
+    swap(arr[idx],arr[end]);
     return idx;
 }
 
