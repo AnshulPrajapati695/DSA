@@ -82,13 +82,27 @@ class List{
             temp->next = newNode;
         }
 
+        void search(int val){
+            Node* temp = head;
+            int idx = 0;
+            while(temp != NULL){
+                if(temp->data == val){
+                    cout<<"Element Found at index "<<idx<<endl;
+                    return;
+                }
+                temp = temp->next; 
+                idx++;
+            }
+            cout<<"Element Not Found!"<<endl;
+        }
+
         void printList(){
             Node* temp = head;
             while(temp != NULL){
                 cout<<temp->data<<" -> ";
                 temp = temp->next;
             }
-            cout<<"NULL";
+            cout<<"NULL"<<endl;
         }
 };
 
@@ -101,5 +115,6 @@ int main(){
     //ll.pop_back();
     ll.insert(4,1);
     ll.printList();
+    ll.search(4);
     return 0;
 }
